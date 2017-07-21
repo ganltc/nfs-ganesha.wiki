@@ -1,5 +1,6 @@
-Welcome to nfs-ganesha wiki
+Welcome to spectrum scale nfs-ganesha wiki
 
-=== Details ===
+Details
+=======
 
 This repo is forked from upstream nfs-ganesha project repository. This repo specifically hosts IBM spectrum scale nfs-ganesha packages.
